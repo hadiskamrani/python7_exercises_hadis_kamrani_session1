@@ -1,0 +1,10 @@
+number1 = 90
+number2 = 76.8
+number3 = 345
+number4 = 6
+print(number1 > number2)
+print(number3 < number4)
+print(number1 == number3)
+print(number2 != number4)
+print(number3 >= number2)
+print(number4 <= number1)
